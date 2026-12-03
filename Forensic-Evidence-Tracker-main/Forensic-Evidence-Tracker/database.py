@@ -1,7 +1,6 @@
-
 import sqlite3
 import tkinter as tk
-from tkinter import ttk
+from tkinter import ttk, messagebox
 
 DB = "forensic.db"
 
@@ -72,14 +71,14 @@ def open_manager(parent, title, table):
     for i, field in enumerate(fields):
         tk.Label(form, text=field.replace("_", " ").title()).grid(row=i, column=0, padx=8, pady=5)
         
-               # THE DROPDOWN LOGIC
+        # THE DROPDOWN LOGIC
         if table == "cases" and field == "priority":
             entry = ttk.Combobox(form, values=["High", "Medium", "Low"], width=27, state="readonly")
             
         elif table == "cases" and field == "status":
             entry = ttk.Combobox(form, values=["Open", "In Progress", "Closed"], width=27, state="readonly")
             
-        # ADD THIS NEW BLOCK FOR EVIDENCE
+        # DROPDOWN FOR EVIDENCE
         elif table == "evidence" and field == "status":
             entry = ttk.Combobox(form, values=["In Lab", "Seized", "Returned", "Archived"], width=27, state="readonly")
             
