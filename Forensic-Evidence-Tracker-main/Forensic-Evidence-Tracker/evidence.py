@@ -1,8 +1,8 @@
-
 from database import open_manager
 
 def open_window(parent):
     open_manager(parent, "Evidence Management", "evidence")
+
 # ==========================================
 # ALGORITHM: Bubble Sort by Priority
 # ==========================================
