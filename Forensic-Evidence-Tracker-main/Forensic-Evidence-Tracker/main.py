@@ -92,7 +92,7 @@ def refresh_dashboard():
 # --- Sidebar Menu Buttons ---
 def open_cases():
     database.open_manager(root, "Manage Cases", "cases")
-    refresh_dashboard() # Refresh numbers when window closes
+    refresh_dashboard() 
 
 def open_evidence():
     database.open_manager(root, "Manage Evidence", "evidence")
@@ -125,4 +125,5 @@ refresh_dashboard()
 # 5. START THE APP
 # =========================================================
 show_login()      
+root.mainloop()
 root.mainloop()   
